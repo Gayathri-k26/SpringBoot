@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Course</title>
+</head>
+<body>
+<h2>Add new Course</h2>
+<form th:action="@{/saveCourse}" th:object="${course}" method="post">
+    CourseName: <input type="text" th:field="*{courseName}"/></br>
+    Description: <input type="text" th:field="*{description}"/></br>
+    Instructor: <input type="text" th:field="*{instructor}"/></br>
+    <button type="submit">Save</button></br>
+</form>
+<a href="/">back</a>
+
+</body>
+</html>
